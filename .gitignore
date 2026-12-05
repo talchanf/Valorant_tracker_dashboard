@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Windows
+*.lnk
+Thumbs.db
+desktop.ini
+
+# Power BI (fichiers temporaires)
+*.pbix.tmp
+.pbi/

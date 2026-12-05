@@ -1,0 +1,56 @@
+{
+  "name": "Valorant Dark Theme",
+  "dataColors": [
+    "#FF4655",
+    "#00E5FF",
+    "#ECE8E1",
+    "#BD3944",
+    "#53212B",
+    "#38E54D",
+    "#FFB800",
+    "#8A949E"
+  ],
+  "background": "#0F1923",
+  "foreground": "#ECE8E1",
+  "tableAccent": "#FF4655",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#1F2731" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#2E3A47" } },
+            "radius": 6
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#ECE8E1" } },
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#0F1923" } },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": { "solid": { "color": "#090F15" } }
+          }
+        ]
+      }
+    }
+  }
+}
