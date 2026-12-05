@@ -36,7 +36,7 @@ Le CSV utilise le point-virgule comme séparateur et l'encodage UTF-8 avec BOM.
 ## Installation
 
 ```bash
-git clone https://github.com/<votre-compte>/valorant_tracker.git
+git clone https://github.com/talchanf/valorant_tracker_dashboard.git
 cd valorant_tracker
 pip install -r requirements.txt
 ```
